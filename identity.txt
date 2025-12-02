@@ -1,0 +1,4 @@
+Name: Areej emaan
+Role: Data analyst
+Reg: QA-PAYBUDDY-001
+Contact: areej@example.local

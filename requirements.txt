@@ -1,0 +1,9 @@
+scapy
+pyshark
+requests
+aiohttp
+python-docx
+reportlab
+matplotlib
+pandas
+tqdm
